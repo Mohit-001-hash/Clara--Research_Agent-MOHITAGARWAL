@@ -58,4 +58,7 @@ Clara automatically evaluates the intent of your query and dynamically routes it
 Follow these steps to set up Clara on your local machine.
 
 ### Prerequisites
+
 Make sure you have Python installed (3.9 or higher is recommended) and Git.
+
+> **Verification:** Run `python --version` (or `python3 --version`) and confirm that Python 3.9 or newer is installed before continuing with the setup process.
